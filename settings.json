@@ -1,0 +1,117 @@
+{
+   "vim.easymotion": true, // https://github.com/easymotion/vim-easymotion
+  "vim.incsearch": true, // Show the next match while entering a search
+  "vim.useSystemClipboard": true, // Use the system clipboard register (*) as the default register
+  "vim.useCtrlKeys": true, // Enable Vim ctrl keys overriding common VS Code operations such as copy, paste, find, etc.
+  "vim.hlsearch": true, // Highlights all text matching current search
+  "vim.leader": "<Space>",
+    "workbench.editorAssociations": {
+        "*.ipynb": "jupyter-notebook"
+    },
+    "C_Cpp.updateChannel": "Insiders",
+    "terminal.integrated.tabs.enabled": true,
+    "debug.allowBreakpointsEverywhere": true,
+    "debug.terminal.clearBeforeReusing": true,
+    "notebook.cellToolbarLocation": {
+        "default": "right",
+        "jupyter-notebook": "left"
+    },
+    "files.autoSave": "afterDelay",
+    "files.exclude": {
+        "**/.classpath": true,
+        "**/.project": true,
+        "**/.settings": true,
+        "**/.factorypath": true
+    },
+    "window.zoomLevel": 1,
+    "workbench.preferredDarkColorTheme": "Visual Studio Dark",
+    "gulp.autoDetect": "on",
+    "grunt.autoDetect": "on",
+    "jake.autoDetect": "on",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.detectIndentation": false,
+    "editor.accessibilitySupport": "off",
+    "hexeditor.columnWidth": 3,
+    "hexeditor.showDecodedText": false,
+    "hexeditor.defaultEndianness": "little",
+    "hexeditor.inspectorType": "aside",
+    "[python]": {
+        "editor.formatOnType": true
+    },
+    "[dart]": {
+        "editor.formatOnSave": true,
+        "editor.formatOnType": true,
+        "editor.rulers": [
+            80
+        ],
+        "editor.selectionHighlight": false,
+        "editor.suggest.snippetsPreventQuickSuggestions": false,
+        "editor.suggestSelection": "first",
+        "editor.tabCompletion": "onlySnippets",
+        "editor.wordBasedSuggestions": "off"
+    },
+    "python.defaultInterpreterPath": "C:\\Users\\bryan\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "cmake.configureOnOpen": true,
+    "workbench.iconTheme": "file-icons",
+    "python.testing.pytestEnabled": true,
+    "editor.largeFileOptimizations": false,
+    "jupyter.askForKernelRestart": false,
+    "makefile.configureOnOpen": true,
+    "notebook.lineNumbers": "on",
+    "godotTools.lsp.serverPort": 6005,
+    "godot.csharp.executablePath": "C:\\Users\\bryan\\Dropbox\\My PC (DESKTOP-72AOSJQ)\\Documents\\Godot\\Godot_v4.3-stable_mono_win64\\Godot_v4.3-stable_mono_win64.exe",
+    "remote.SSH.remotePlatform": {
+        "mercury.cs.uml.edu": "linux"
+    },
+    "spellchecker.ignoreWordsList": [
+        "TTRPG"
+    ],
+    "python.analysis.typeCheckingMode": "standard",
+    "git.autofetch": true,
+    "window.restoreWindows": "none",
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    },
+    "workbench.colorTheme": "Monokai Dimmed",
+    "glassit.alpha": 255,
+    "editor.autoClosingQuotes": "never",
+    "workbench.statusBar.visible": true,
+    "vim.insertModeKeyBindings": [
+        {
+            "before": [
+                "<Tab>"
+            ],
+            "commands": [
+                "tab"
+            ]
+        }
+    ],
+    "vim.visualModeKeyBindings": [
+        {
+            "before": [
+                "<Tab>"
+            ],
+            "commands": [
+                "editor.action.indentLines"
+            ]
+        },
+        {
+            "before": [
+                "<S-Tab>"
+            ],
+            "commands": [
+                "editor.action.outdentLines"
+            ]
+        }
+    ],
+    "vim.handleKeys": {
+        // Avoid Vim overriding VSCode default keybindings like find or select all in Windows
+        // These two keybindings below shouldn't matter in Mac
+        "<C-a>": false,
+        "<C-f>": false,
+        "<C-w>": false,
+    },
+}
