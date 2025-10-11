@@ -1,10 +1,9 @@
 {
-   "vim.easymotion": true, // https://github.com/easymotion/vim-easymotion
-  "vim.incsearch": true, // Show the next match while entering a search
-  "vim.useSystemClipboard": true, // Use the system clipboard register (*) as the default register
-  "vim.useCtrlKeys": true, // Enable Vim ctrl keys overriding common VS Code operations such as copy, paste, find, etc.
-  "vim.hlsearch": true, // Highlights all text matching current search
-  "vim.leader": "<Space>",
+    "vim.incsearch": true, // Show the next match while entering a search
+    "vim.useSystemClipboard": true, // Use the system clipboard register (*) as the default register
+    "vim.useCtrlKeys": true, // Enable Vim ctrl keys overriding common VS Code operations such as copy, paste, find, etc.
+    "vim.hlsearch": true, // Highlights all text matching current search
+    "vim.leader": "<Space>",
     "workbench.editorAssociations": {
         "*.ipynb": "jupyter-notebook"
     },
@@ -23,7 +22,7 @@
         "**/.settings": true,
         "**/.factorypath": true
     },
-    "window.zoomLevel": 1,
+    "window.zoomLevel": 2,
     "workbench.preferredDarkColorTheme": "Visual Studio Dark",
     "gulp.autoDetect": "on",
     "grunt.autoDetect": "on",
@@ -58,14 +57,6 @@
     "jupyter.askForKernelRestart": false,
     "makefile.configureOnOpen": true,
     "notebook.lineNumbers": "on",
-    "godotTools.lsp.serverPort": 6005,
-    "godot.csharp.executablePath": "C:\\Users\\bryan\\Dropbox\\My PC (DESKTOP-72AOSJQ)\\Documents\\Godot\\Godot_v4.3-stable_mono_win64\\Godot_v4.3-stable_mono_win64.exe",
-    "remote.SSH.remotePlatform": {
-        "mercury.cs.uml.edu": "linux"
-    },
-    "spellchecker.ignoreWordsList": [
-        "TTRPG"
-    ],
     "python.analysis.typeCheckingMode": "standard",
     "git.autofetch": true,
     "window.restoreWindows": "none",
@@ -75,8 +66,7 @@
         "markdown": false,
         "scminput": false
     },
-    "workbench.colorTheme": "Monokai Dimmed",
-    "glassit.alpha": 255,
+    "workbench.colorTheme": "Kimbie Dark",
     "editor.autoClosingQuotes": "never",
     "workbench.statusBar.visible": true,
     "vim.insertModeKeyBindings": [
@@ -111,7 +101,40 @@
         // Avoid Vim overriding VSCode default keybindings like find or select all in Windows
         // These two keybindings below shouldn't matter in Mac
         "<C-a>": false,
+        "<C-v>": false,
+        "<C-c>": false,
+        "<C-x>": false,
         "<C-f>": false,
-        "<C-w>": false,
+        "<C-w>": true,
+        "<tab>": false,
+        "<S-tab>": false
     },
+    "vim.normalModeKeyBindingsNonRecursive": [
+        // NAVIGATION
+        // panes
+        {
+            "before": [ "leader", "h" ],
+            "commands": [
+                "workbench.action.focusLeftGroup"
+            ]
+        },
+        {
+            "before": [ "leader","j" ],
+            "commands": [
+                "workbench.action.focusBelowGroup"
+            ]
+        },
+        {
+            "before": [ "leader", "k" ],
+            "commands": [
+                "workbench.action.focusAboveGroup"
+            ]
+        },
+        {
+            "before": [ "leader", "l" ],
+            "commands": [
+                "workbench.action.focusRightGroup"
+            ]
+        },
+    ]
 }
