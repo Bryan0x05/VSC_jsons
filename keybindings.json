@@ -1,64 +1,66 @@
-// Place your key bindings in this file to override the defaults
 [
-    // Terminal naviagation
+    // =========================
+    // CREATE TERMINAL
+    // =========================
     {
-        "key": "alt+e",
-        "command": "workbench.action.terminal.focusNext",
+        "key": "ctrl+w c",
+        "command": "workbench.action.terminal.new"
     },
+    // Toggle terminal fullscreen
     {
-        "key": "alt+q",
-        "command": "workbench.action.terminal.focusPrevious",
-    },
-    {
-        "key": "alt+shift+e",
-        "command": "workbench.action.terminal.focusNextPane"
-    },
-    {
-        "key": "alt+shift+q",
-        "command": "workbench.action.terminal.focusPreviousPane"
-    },
-    {
-        "key": "ctrl+t",
-        "command": "workbench.action.togglePanel"
-    },
-    {
-        "key": "alt+m",
+        "key": "ctrl+m",
         "command": "workbench.action.toggleMaximizedPanel",
         "when": "terminalFocus"
     },
+    // Toggle terminal window
     {
-        "key": "alt+n",
-        "command": "workbench.action.terminal.new",
-        "when": "terminalFocus"
+        "key": "ctrl+`",
+        "command": "workbench.action.togglePanel"
     },
+    // =========================
+    // SPLITS
+    // =========================
+    // Vertical split (like :vsplit)
     {
-        "key": "alt+c",
-        "command": "workbench.action.terminal.kill",
-        "when": "terminalFocus"
-    },
-    {
-        "key": "alt+s",
+        "key": "ctrl+w s",
         "command": "workbench.action.terminal.split",
         "when": "terminalFocus"
     },
     {
-        "key": "alt+h",
-        "command": "workbench.action.terminal.toggleTerminalSplitLayout",
+        "key": "ctrl+w b",
+        "command": "workbench.action.toggleSidebarVisibility"
+    },
+    // =========================
+    // KILL TERMINAL
+    // =========================
+    {
+        "key": "ctrl+w q",
+        "command": "workbench.action.terminal.kill",
         "when": "terminalFocus"
     },
-    // Window / pan navigation
+    // =========================
+    // NAVIGATION (ARROW KEYS)
+    // =========================
     {
-        "key": "ctrl+e",
-        "command": "workbench.action.nextEditor"
+        "key": "ctrl+w left",
+        "command": "workbench.action.terminal.focusPreviousPane",
+        "when": "terminalFocus"
     },
     {
-        "key": "ctrl+q",
-        "command": "workbench.action.previousEditor"
+        "key": "ctrl+w right",
+        "command": "workbench.action.terminal.focusNextPane",
+        "when": "terminalFocus"
     },
-    // vim ctrl+w window management handles edtior splitting and nav
-    // Quick open
+    // Up/Down don't really exist unless layout supports it,
+    // so we map them to instance switching
     {
-        "key": "ctrl+o",
-        "command":"workbench.action.quickOpen"
+        "key": "ctrl+w up",
+        "command": "workbench.action.terminal.focusPrevious",
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+w down",
+        "command": "workbench.action.terminal.focusNext",
+        "when": "terminalFocus"
     },
 ]
